@@ -7,7 +7,7 @@ unfollow,follow,nume_schimbate = diff.comparare_zile(vechi, nou)
 
 assert unfollow == {'ufwe', 'dawd'}
 assert follow == {'gsef', 'hjkl'}
-assert nume_schimbate == [{'ana': 'anaa'}]
+assert nume_schimbate == [('cawd','ana','anaa')]
 
 print("Unfollow:", unfollow)
 print("Follow:", follow)
